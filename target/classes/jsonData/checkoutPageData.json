@@ -1,0 +1,19 @@
+[
+  {
+  "addressSelectedBothText":"The selected address will be used both",
+  "incorrectLoginMessage": "Authentication failed.",
+  "address1": "France paris",
+  "address2": "United States NewYork",
+  "city1": "Paris",
+  "city2": "New York",
+  "state":"New York",
+  "postalCode": "34534",
+  "country1": "France",
+  "country2": "United States",
+  "freeText": "Free",
+  "taxShippingPrice": "$7.00",
+  "pickupText": "Pick up in-store",
+  "noPaymentText": "Unfortunately, there is no payment method available.",
+  "payByBankText": "Pay by bank wire"
+  }
+]

@@ -1,0 +1,333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="228.635" tests="8" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\Software_Testing\Automation Projects\TestStore\target\test-classes;D:\Software_Testing\Automation Projects\TestStore\target\classes;C:\Users\Google\.m2\repository\org\aspectj\aspectjweaver\1.9.22.1\aspectjweaver-1.9.22.1.jar;C:\Users\Google\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Google\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Google\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Google\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-java\4.38.0\selenium-java-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-api\4.38.0\selenium-api-4.38.0.jar;C:\Users\Google\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.38.0\selenium-chrome-driver-4.38.0.jar;C:\Users\Google\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.38.0\selenium-chromium-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-json\4.38.0\selenium-json-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.38.0\selenium-manager-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v140\4.38.0\selenium-devtools-v140-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.38.0\selenium-devtools-v141-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.38.0\selenium-devtools-v142-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.38.0\selenium-edge-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.38.0\selenium-firefox-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-http\4.38.0\selenium-http-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.38.0\selenium-ie-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.38.0\selenium-remote-driver-4.38.0.jar;C:\Users\Google\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\Google\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Google\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Google\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\Google\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-api\1.55.0\opentelemetry-api-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-context\1.55.0\opentelemetry-context-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-common\1.55.0\opentelemetry-common-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.55.0\opentelemetry-exporter-logging-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.55.0\opentelemetry-sdk-common-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.55.0\opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.55.0\opentelemetry-sdk-extension-autoconfigure-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.55.0\opentelemetry-sdk-trace-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.55.0\opentelemetry-sdk-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.55.0\opentelemetry-sdk-metrics-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.55.0\opentelemetry-sdk-logs-1.55.0.jar;C:\Users\Google\.m2\repository\net\bytebuddy\byte-buddy\1.17.8\byte-buddy-1.17.8.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-os\4.38.0\selenium-os-4.38.0.jar;C:\Users\Google\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.38.0\selenium-safari-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-support\4.38.0\selenium-support-4.38.0.jar;C:\Users\Google\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\Google\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\Google\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\Google\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.25.1\log4j-slf4j2-impl-2.25.1.jar;C:\Users\Google\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.1\log4j-core-2.25.1.jar;C:\Users\Google\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.1\log4j-api-2.25.1.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-testng\2.24.0\allure-testng-2.24.0.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-java-commons\2.24.0\allure-java-commons-2.24.0.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-model\2.24.0\allure-model-2.24.0.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-test-filter\2.24.0\allure-test-filter-2.24.0.jar;C:\Users\Google\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Africa/Cairo"/>
+    <property name="suiteXmlFile" value="smoke_tests.xml"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="US"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-21\bin"/>
+    <property name="sun.java.command" value="C:\Program Files\KMSpico\temp\surefire13317286990078504282\surefirebooter-20251204220139961_3.jar C:\Program Files\KMSpico\temp\surefire13317286990078504282 2025-12-04T22-01-39_539-jvmRun1 surefire-20251204220139961_1tmp surefire_0-20251204220139961_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\Software_Testing\Automation Projects\TestStore\target\test-classes;D:\Software_Testing\Automation Projects\TestStore\target\classes;C:\Users\Google\.m2\repository\org\aspectj\aspectjweaver\1.9.22.1\aspectjweaver-1.9.22.1.jar;C:\Users\Google\.m2\repository\org\testng\testng\7.11.0\testng-7.11.0.jar;C:\Users\Google\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\Google\.m2\repository\org\jcommander\jcommander\1.83\jcommander-1.83.jar;C:\Users\Google\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-java\4.38.0\selenium-java-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-api\4.38.0\selenium-api-4.38.0.jar;C:\Users\Google\.m2\repository\org\jspecify\jspecify\1.0.0\jspecify-1.0.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-chrome-driver\4.38.0\selenium-chrome-driver-4.38.0.jar;C:\Users\Google\.m2\repository\com\google\auto\service\auto-service-annotations\1.1.1\auto-service-annotations-1.1.1.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-chromium-driver\4.38.0\selenium-chromium-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-json\4.38.0\selenium-json-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-manager\4.38.0\selenium-manager-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v140\4.38.0\selenium-devtools-v140-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v141\4.38.0\selenium-devtools-v141-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-devtools-v142\4.38.0\selenium-devtools-v142-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-edge-driver\4.38.0\selenium-edge-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-firefox-driver\4.38.0\selenium-firefox-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-http\4.38.0\selenium-http-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-ie-driver\4.38.0\selenium-ie-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-remote-driver\4.38.0\selenium-remote-driver-4.38.0.jar;C:\Users\Google\.m2\repository\com\google\guava\guava\33.5.0-jre\guava-33.5.0-jre.jar;C:\Users\Google\.m2\repository\com\google\guava\failureaccess\1.0.3\failureaccess-1.0.3.jar;C:\Users\Google\.m2\repository\com\google\guava\listenablefuture\9999.0-empty-to-avoid-conflict-with-guava\listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar;C:\Users\Google\.m2\repository\com\google\errorprone\error_prone_annotations\2.41.0\error_prone_annotations-2.41.0.jar;C:\Users\Google\.m2\repository\com\google\j2objc\j2objc-annotations\3.1\j2objc-annotations-3.1.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-api\1.55.0\opentelemetry-api-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-context\1.55.0\opentelemetry-context-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-common\1.55.0\opentelemetry-common-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-exporter-logging\1.55.0\opentelemetry-exporter-logging-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-common\1.55.0\opentelemetry-sdk-common-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure-spi\1.55.0\opentelemetry-sdk-extension-autoconfigure-spi-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-extension-autoconfigure\1.55.0\opentelemetry-sdk-extension-autoconfigure-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-trace\1.55.0\opentelemetry-sdk-trace-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk\1.55.0\opentelemetry-sdk-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-metrics\1.55.0\opentelemetry-sdk-metrics-1.55.0.jar;C:\Users\Google\.m2\repository\io\opentelemetry\opentelemetry-sdk-logs\1.55.0\opentelemetry-sdk-logs-1.55.0.jar;C:\Users\Google\.m2\repository\net\bytebuddy\byte-buddy\1.17.8\byte-buddy-1.17.8.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-os\4.38.0\selenium-os-4.38.0.jar;C:\Users\Google\.m2\repository\org\apache\commons\commons-exec\1.5.0\commons-exec-1.5.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-safari-driver\4.38.0\selenium-safari-driver-4.38.0.jar;C:\Users\Google\.m2\repository\org\seleniumhq\selenium\selenium-support\4.38.0\selenium-support-4.38.0.jar;C:\Users\Google\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.19.2\jackson-databind-2.19.2.jar;C:\Users\Google\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.19.2\jackson-annotations-2.19.2.jar;C:\Users\Google\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.19.2\jackson-core-2.19.2.jar;C:\Users\Google\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.25.1\log4j-slf4j2-impl-2.25.1.jar;C:\Users\Google\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.1\log4j-core-2.25.1.jar;C:\Users\Google\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.1\log4j-api-2.25.1.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-testng\2.24.0\allure-testng-2.24.0.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-java-commons\2.24.0\allure-java-commons-2.24.0.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-model\2.24.0\allure-model-2.24.0.jar;C:\Users\Google\.m2\repository\io\qameta\allure\allure-test-filter\2.24.0\allure-test-filter-2.24.0.jar;C:\Users\Google\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Google"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2025-04-15"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-21"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\Software_Testing\Automation Projects\TestStore"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Program Files\KMSpico\temp\surefire13317286990078504282\surefirebooter-20251204220139961_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.7+8-LTS-245"/>
+    <property name="user.name" value="Google"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Google\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\PROGRA~1\KMSpico\temp\"/>
+    <property name="java.version" value="21.0.7"/>
+    <property name="user.dir" value="D:\Software_Testing\Automation Projects\TestStore"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-21\bin;C:\Windows\Sun\Java\bin;C:\Windows\system32;C:\Windows;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files\Microsoft\jdk-11.0.16.101-hotspot\bin;C:\Program Files (x86)\Common Files\Oracle\Java\javapath;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Windows\System32\OpenSSH\;C:\Program Files\Microsoft SQL Server\150\Tools\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\Tools\Binn\;C:\Program Files\Microsoft SQL Server\Client SDK\ODBC\170\Tools\Binn\;C:\Program Files\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files (x86)\Microsoft SQL Server\160\DTS\Binn\;C:\Program Files\Microsoft SQL Server\120\Tools\Binn\;C:\Program Files\Common Files\Autodesk Shared\;C:\Program Files\Java\jdk-21\bin;C:\Program Files\apache-maven-3.9.9-bin\apache-maven-3.9.9\bin;C:\Program Files\nodejs\;C:\Program Files\nodejs\C:\node_modules\npm\bin;C:\Users\Google\AppData\Local\Microsoft\WindowsApps;C:\Users\Google\.dotnet\tools;C:\Users\Google\AppData\Roaming\npm;C:\Users\Google\AppData\Local\Programs\Microsoft VS Code\bin;C:\Program Files\nodejs\node_modules\npm\bin;;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="21.0.7+8-LTS-245"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="getWebsiteTitle" classname="testPages.HomePage01Test" time="1.843">
+    <system-out><![CDATA[[DEBUG] - [04-12-2025 22:01:49] [main] [org.testng.TestNG:82] - suiteXmlPath: "D:\Software_Testing\Automation Projects\TestStore\smoke_tests.xml"
+[INFO] - [04-12-2025 22:02:06] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:02:27] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:02:27] [main] [utils.uiActions.ElementActions:24] - got page title:  Test Store
+[INFO] - [04-12-2025 22:02:29] [main] [utils.listener.Listener:24] - Method passed: getWebsiteTitle
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:02:06 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+  <testcase name="loginSuccessfully" classname="testPages.LoginPage02Test" time="5.691">
+    <system-out><![CDATA[[INFO] - [04-12-2025 22:02:30] [main] [utils.driverFactory.DriverManager:24] - closed the driver successfully
+[INFO] - [04-12-2025 22:02:32] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:02:41] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:02:41] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> css selector: a[href*="controller=authentication?"]] to be clickable
+[INFO] - [04-12-2025 22:02:43] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> css selector: a[href*="controller=authentication?"]]
+[INFO] - [04-12-2025 22:02:43] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> id: field-email] to be visible
+[INFO] - [04-12-2025 22:02:44] [main] [utils.uiActions.ElementActions:24] - sent data:  ahmedhussein23@gmail.com  in element:  [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> id: field-email]
+[INFO] - [04-12-2025 22:02:44] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> id: field-password] to be visible
+[INFO] - [04-12-2025 22:02:44] [main] [utils.uiActions.ElementActions:24] - sent data:  123@password  in element:  [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> id: field-password]
+[INFO] - [04-12-2025 22:02:44] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> id: submit-login] to be clickable
+[INFO] - [04-12-2025 22:02:49] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> id: submit-login]
+[INFO] - [04-12-2025 22:02:49] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> css selector: a span.hidden-sm-down] to be visible
+[INFO] - [04-12-2025 22:02:49] [main] [utils.uiActions.ElementActions:24] - got text:  ahmed hussein  from element:  [[ChromeDriver: chrome on windows (b226b00676a8274c3841649e54996646)] -> css selector: a span.hidden-sm-down]
+[INFO] - [04-12-2025 22:02:49] [main] [utils.listener.Listener:24] - Method passed: loginSuccessfully
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:02:32 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+  <testcase name="logoutSuccessfully" classname="testPages.LoginPage02Test" time="5.978">
+    <system-out><![CDATA[[INFO] - [04-12-2025 22:02:50] [main] [utils.driverFactory.DriverManager:24] - closed the driver successfully
+[INFO] - [04-12-2025 22:02:55] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:02:58] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:02:58] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> css selector: a[href*="controller=authentication?"]] to be clickable
+[INFO] - [04-12-2025 22:02:59] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> css selector: a[href*="controller=authentication?"]]
+[INFO] - [04-12-2025 22:03:00] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> id: field-email] to be visible
+[INFO] - [04-12-2025 22:03:00] [main] [utils.uiActions.ElementActions:24] - sent data:  ahmedhussein23@gmail.com  in element:  [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> id: field-email]
+[INFO] - [04-12-2025 22:03:00] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> id: field-password] to be visible
+[INFO] - [04-12-2025 22:03:00] [main] [utils.uiActions.ElementActions:24] - sent data:  123@password  in element:  [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> id: field-password]
+[INFO] - [04-12-2025 22:03:00] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> id: submit-login] to be clickable
+[INFO] - [04-12-2025 22:03:02] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> id: submit-login]
+[INFO] - [04-12-2025 22:03:02] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> css selector: div.user-info a[href*="mylogout="]] to be clickable
+[INFO] - [04-12-2025 22:03:05] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> css selector: div.user-info a[href*="mylogout="]]
+[INFO] - [04-12-2025 22:03:05] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> css selector: div.user-info span.hidden-sm-down] to be visible
+[INFO] - [04-12-2025 22:03:05] [main] [utils.uiActions.ElementActions:24] - got text:  Sign in  from element:  [[ChromeDriver: chrome on windows (d158122537e55e1e9f010a8d7ff0a861)] -> css selector: div.user-info span.hidden-sm-down]
+[INFO] - [04-12-2025 22:03:05] [main] [utils.listener.Listener:24] - Method passed: logoutSuccessfully
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:02:55 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+  <testcase name="SearchWithValidKey" classname="testPages.SearchPage03Test" time="3.169">
+    <system-out><![CDATA[[INFO] - [04-12-2025 22:03:07] [main] [utils.driverFactory.DriverManager:24] - closed the driver successfully
+[INFO] - [04-12-2025 22:03:09] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:03:13] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:03:13] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (637c0f4a4d079fe0f886bf74b2a8bce8)] -> css selector: input[aria-label="Search"]] to be visible
+[INFO] - [04-12-2025 22:03:13] [main] [utils.uiActions.ElementActions:24] - sent data:  notebook  in element:  [[ChromeDriver: chrome on windows (637c0f4a4d079fe0f886bf74b2a8bce8)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:03:14] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (637c0f4a4d079fe0f886bf74b2a8bce8)] -> css selector: input[aria-label="Search"]] to be clickable
+[INFO] - [04-12-2025 22:03:16] [main] [utils.uiActions.ElementActions:24] - click enter by sendKeys for element : [[ChromeDriver: chrome on windows (637c0f4a4d079fe0f886bf74b2a8bce8)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:03:16] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (637c0f4a4d079fe0f886bf74b2a8bce8)] -> xpath: //a[text()="Hummingbird notebook"]] to be clickable
+[INFO] - [04-12-2025 22:03:16] [main] [utils.uiActions.ElementActions:24] - element is displayed on: [[ChromeDriver: chrome on windows (637c0f4a4d079fe0f886bf74b2a8bce8)] -> xpath: //a[text()="Hummingbird notebook"]]
+[INFO] - [04-12-2025 22:03:16] [main] [utils.listener.Listener:24] - Method passed: SearchWithValidKey
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:03:09 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+  <testcase name="addProductToCartSuccessfully" classname="testPages.ProductPage04Test" time="7.723">
+    <system-out><![CDATA[[INFO] - [04-12-2025 22:03:17] [main] [utils.driverFactory.DriverManager:24] - closed the driver successfully
+[INFO] - [04-12-2025 22:03:19] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:03:28] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:03:28] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: input[aria-label="Search"]] to be visible
+[INFO] - [04-12-2025 22:03:28] [main] [utils.uiActions.ElementActions:24] - sent data:  mug  in element:  [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:03:28] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: input[aria-label="Search"]] to be clickable
+[INFO] - [04-12-2025 22:03:30] [main] [utils.uiActions.ElementActions:24] - click enter by sendKeys for element : [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:03:30] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: a[content*="rewrite=mug-the-best-is-yet-to-come"]] to be clickable
+[INFO] - [04-12-2025 22:03:34] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: a[content*="rewrite=mug-the-best-is-yet-to-come"]]
+[INFO] - [04-12-2025 22:03:34] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:03:34] [main] [utils.uiActions.ElementActions:24] - select all by sendKeys for element:  [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:03:35] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:03:35] [main] [utils.uiActions.ElementActions:24] - delete all by sendKeys for element : [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:03:35] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:03:37] [main] [utils.uiActions.ElementActions:24] - sent data:  2  in element:  [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:03:37] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:03:38] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: button[data-button-action="add-to-cart"]]
+[INFO] - [04-12-2025 22:03:39] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:03:39] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> css selector: button[data-button-action="add-to-cart"]]
+[INFO] - [04-12-2025 22:03:39] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.cssSelector: button[data-button-action="add-to-cart"]
+[INFO] - [04-12-2025 22:03:42] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> xpath: (//span[contains(text(),"Quantity")])[2]] to be visible
+[INFO] - [04-12-2025 22:03:42] [main] [utils.uiActions.ElementActions:24] - got text:  Quantity: 2  from element:  [[ChromeDriver: chrome on windows (72897b69dd24647c061bafb47bcc1eb0)] -> xpath: (//span[contains(text(),"Quantity")])[2]]
+[INFO] - [04-12-2025 22:03:42] [main] [utils.listener.Listener:24] - Method passed: addProductToCartSuccessfully
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:03:19 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+  <testcase name="clickProceedToCheckoutButton" classname="testPages.CartPage05Test" time="5.097">
+    <system-out><![CDATA[[INFO] - [04-12-2025 22:03:43] [main] [utils.driverFactory.DriverManager:24] - closed the driver successfully
+[INFO] - [04-12-2025 22:03:45] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:03:53] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:03:53] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: input[aria-label="Search"]] to be visible
+[INFO] - [04-12-2025 22:03:53] [main] [utils.uiActions.ElementActions:24] - sent data:  notebook  in element:  [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:03:53] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: input[aria-label="Search"]] to be clickable
+[INFO] - [04-12-2025 22:03:55] [main] [utils.uiActions.ElementActions:24] - click enter by sendKeys for element : [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:03:55] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> xpath: //a[text()="Hummingbird notebook"]] to be clickable
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> xpath: //a[text()="Hummingbird notebook"]]
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementActions:24] - select all by sendKeys for element:  [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementActions:24] - delete all by sendKeys for element : [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementActions:24] - sent data:  1  in element:  [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: button[data-button-action="add-to-cart"]]
+[INFO] - [04-12-2025 22:03:58] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.cssSelector: button[data-button-action="add-to-cart"]
+[INFO] - [04-12-2025 22:04:00] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:04:00] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> xpath: //a[contains(.,"Proceed to checkout")]]
+[INFO] - [04-12-2025 22:04:02] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.xpath: //a[contains(.,"Proceed to checkout")]
+[INFO] - [04-12-2025 22:04:02] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: a[href*="controller=order"]] to be clickable
+[INFO] - [04-12-2025 22:04:02] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: a[href*="controller=order"]]
+[INFO] - [04-12-2025 22:04:02] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: a[href*="controller=order"]] to be clickable
+[INFO] - [04-12-2025 22:04:06] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: a[href*="controller=order"]]
+[INFO] - [04-12-2025 22:04:07] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: a[href="#checkout-login-form"]] to be visible
+[INFO] - [04-12-2025 22:04:07] [main] [utils.uiActions.ElementActions:24] - got text:  Sign in  from element:  [[ChromeDriver: chrome on windows (798d0fc0859ecf0027bcfc0e8f72461c)] -> css selector: a[href="#checkout-login-form"]]
+[INFO] - [04-12-2025 22:04:07] [main] [utils.listener.Listener:24] - Method passed: clickProceedToCheckoutButton
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:03:45 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+  <testcase name="test_SuccessOrderMsg" classname="testPages.CheckoutPage06Test" time="17.925">
+    <system-out><![CDATA[[INFO] - [04-12-2025 22:04:07] [main] [utils.driverFactory.DriverManager:24] - closed the driver successfully
+[INFO] - [04-12-2025 22:04:10] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:04:16] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:04:16] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[aria-label="Search"]] to be visible
+[INFO] - [04-12-2025 22:04:16] [main] [utils.uiActions.ElementActions:24] - sent data:  notebook  in element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:04:16] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[aria-label="Search"]] to be clickable
+[INFO] - [04-12-2025 22:04:17] [main] [utils.uiActions.ElementActions:24] - click enter by sendKeys for element : [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:04:18] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //a[text()="Hummingbird notebook"]] to be clickable
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //a[text()="Hummingbird notebook"]]
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementActions:24] - select all by sendKeys for element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementActions:24] - delete all by sendKeys for element : [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementActions:24] - sent data:  2  in element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[data-button-action="add-to-cart"]]
+[INFO] - [04-12-2025 22:04:20] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.cssSelector: button[data-button-action="add-to-cart"]
+[INFO] - [04-12-2025 22:04:33] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:04:33] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //a[contains(.,"Proceed to checkout")]]
+[INFO] - [04-12-2025 22:04:34] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.xpath: //a[contains(.,"Proceed to checkout")]
+[INFO] - [04-12-2025 22:04:34] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: a[href*="controller=order"]] to be clickable
+[INFO] - [04-12-2025 22:04:34] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: a[href*="controller=order"]]
+[INFO] - [04-12-2025 22:04:34] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: a[href*="controller=order"]] to be clickable
+[INFO] - [04-12-2025 22:04:35] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: a[href*="controller=order"]]
+[INFO] - [04-12-2025 22:04:35] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: a[href="#checkout-login-form"]] to be clickable
+[INFO] - [04-12-2025 22:04:36] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: a[href="#checkout-login-form"]]
+[INFO] - [04-12-2025 22:04:36] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[autocomplete="email"]] to be visible
+[INFO] - [04-12-2025 22:04:36] [main] [utils.uiActions.ElementActions:24] - sent data:  ahmedhussein23@gmail.com  in element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[autocomplete="email"]]
+[INFO] - [04-12-2025 22:04:36] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //input[contains(@autocomplete,"email")]//following::input[@type="password"]] to be visible
+[INFO] - [04-12-2025 22:04:36] [main] [utils.uiActions.ElementActions:24] - sent data:  123@password  in element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //input[contains(@autocomplete,"email")]//following::input[@type="password"]]
+[INFO] - [04-12-2025 22:04:36] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[data-link-action="sign-in"]] to be clickable
+[INFO] - [04-12-2025 22:04:38] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[data-link-action="sign-in"]]
+[INFO] - [04-12-2025 22:04:38] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:04:38] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: a[data-link-action="delete-address"]]
+[INFO] - [04-12-2025 22:04:42] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.cssSelector: a[data-link-action="delete-address"]
+[INFO] - [04-12-2025 22:04:42] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[id="field-address1"]] to be clickable
+[INFO] - [04-12-2025 22:04:42] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[id="field-address1"]]
+[INFO] - [04-12-2025 22:04:42] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[id="field-address1"]] to be clickable
+[INFO] - [04-12-2025 22:04:42] [main] [utils.uiActions.ElementActions:24] - sent data:  United States NewYork  in element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: input[id="field-address1"]]
+[INFO] - [04-12-2025 22:04:42] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-city] to be clickable
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-city]
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-city] to be clickable
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementActions:24] - sent data:  New York  in element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-city]
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-id_state] to be clickable
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-id_state]
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-id_state] to be clickable
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.SelectElements:24] - select text by value : New York  on element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-id_state]
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-postcode] to be clickable
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-postcode]
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-postcode] to be clickable
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementActions:24] - sent data:  34534  in element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> id: field-postcode]
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.ElementWaits:24] - waited for:7 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[name="confirm-addresses"]] to be clickable
+[INFO] - [04-12-2025 22:04:43] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[name="confirm-addresses"]]
+[INFO] - [04-12-2025 22:04:44] [main] [utils.uiActions.ElementWaits:24] - waited for:7 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[name="confirm-addresses"]] to be clickable
+[INFO] - [04-12-2025 22:04:45] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[name="confirm-addresses"]]
+[INFO] - [04-12-2025 22:04:45] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[name="confirmDeliveryOption"]] to be clickable
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: button[name="confirmDeliveryOption"]]
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: label[for="payment-option-1"]]
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.cssSelector: label[for="payment-option-1"]
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]] to be clickable
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]]
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]] to be clickable
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]]
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //button[contains(text(),"Place order")]] to be clickable
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //button[contains(text(),"Place order")]]
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //button[contains(text(),"Place order")]] to be clickable
+[INFO] - [04-12-2025 22:04:47] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //button[contains(text(),"Place order")]]
+[INFO] - [04-12-2025 22:04:53] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //h3[contains(.,"Your order is confirmed")]] to be visible
+[INFO] - [04-12-2025 22:04:53] [main] [utils.uiActions.ElementActions:24] - got text:  YOUR ORDER IS CONFIRMED  from element:  [[ChromeDriver: chrome on windows (47e3d4d3d8864c1d55e9a106531c8a63)] -> xpath: //h3[contains(.,"Your order is confirmed")]]
+[INFO] - [04-12-2025 22:04:53] [main] [utils.listener.Listener:24] - Method passed: test_SuccessOrderMsg
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:04:10 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+  <testcase name="clickLogoutButton" classname="testPages.OrderConfirmationPage07Test" time="6.454">
+    <system-out><![CDATA[[INFO] - [04-12-2025 22:04:54] [main] [utils.driverFactory.DriverManager:24] - closed the driver successfully
+[INFO] - [04-12-2025 22:04:56] [main] [utils.driverFactory.DriverManager:24] - Driver initialized on the browser: chrome
+[INFO] - [04-12-2025 22:05:04] [main] [utils.uiActions.ElementActions:24] - navigated to the URL : https://teststore.automationtesting.co.uk/index.php
+[INFO] - [04-12-2025 22:05:04] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: input[aria-label="Search"]] to be visible
+[INFO] - [04-12-2025 22:05:04] [main] [utils.uiActions.ElementActions:24] - sent data:  mug  in element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:05:04] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: input[aria-label="Search"]] to be clickable
+[INFO] - [04-12-2025 22:05:06] [main] [utils.uiActions.ElementActions:24] - click enter by sendKeys for element : [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: input[aria-label="Search"]]
+[INFO] - [04-12-2025 22:05:06] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[content*="rewrite=mug-the-best-is-yet-to-come"]] to be clickable
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[content*="rewrite=mug-the-best-is-yet-to-come"]]
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementActions:24] - select all by sendKeys for element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementActions:24] - delete all by sendKeys for element : [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> id: quantity_wanted] to be visible
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementActions:24] - sent data:  2  in element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> id: quantity_wanted]
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[data-button-action="add-to-cart"]]
+[INFO] - [04-12-2025 22:05:09] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.cssSelector: button[data-button-action="add-to-cart"]
+[INFO] - [04-12-2025 22:05:11] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:05:11] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> xpath: //a[contains(.,"Proceed to checkout")]]
+[INFO] - [04-12-2025 22:05:13] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.xpath: //a[contains(.,"Proceed to checkout")]
+[INFO] - [04-12-2025 22:05:13] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[href*="controller=order"]] to be clickable
+[INFO] - [04-12-2025 22:05:13] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[href*="controller=order"]]
+[INFO] - [04-12-2025 22:05:13] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[href*="controller=order"]] to be clickable
+[INFO] - [04-12-2025 22:05:15] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[href*="controller=order"]]
+[INFO] - [04-12-2025 22:05:15] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[href="#checkout-login-form"]] to be clickable
+[INFO] - [04-12-2025 22:05:15] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: a[href="#checkout-login-form"]]
+[INFO] - [04-12-2025 22:05:15] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: input[autocomplete="email"]] to be visible
+[INFO] - [04-12-2025 22:05:16] [main] [utils.uiActions.ElementActions:24] - sent data:  ahmedhussein23@gmail.com  in element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: input[autocomplete="email"]]
+[INFO] - [04-12-2025 22:05:16] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> xpath: //input[contains(@autocomplete,"email")]//following::input[@type="password"]] to be visible
+[INFO] - [04-12-2025 22:05:16] [main] [utils.uiActions.ElementActions:24] - sent data:  123@password  in element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> xpath: //input[contains(@autocomplete,"email")]//following::input[@type="password"]]
+[INFO] - [04-12-2025 22:05:16] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[data-link-action="sign-in"]] to be clickable
+[INFO] - [04-12-2025 22:05:19] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[data-link-action="sign-in"]]
+[INFO] - [04-12-2025 22:05:19] [main] [utils.uiActions.ElementWaits:24] - waited for:7 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[name="confirm-addresses"]] to be clickable
+[INFO] - [04-12-2025 22:05:19] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[name="confirm-addresses"]]
+[INFO] - [04-12-2025 22:05:19] [main] [utils.uiActions.ElementWaits:24] - waited for:7 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[name="confirm-addresses"]] to be clickable
+[INFO] - [04-12-2025 22:05:21] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[name="confirm-addresses"]]
+[INFO] - [04-12-2025 22:05:21] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[name="confirmDeliveryOption"]] to be clickable
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: button[name="confirmDeliveryOption"]]
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.ElementWaits:24] - you can click the element now
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: label[for="payment-option-1"]]
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.ElementWaits:24] - Clicked element successfully: By.cssSelector: label[for="payment-option-1"]
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]] to be clickable
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]]
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]] to be clickable
+[INFO] - [04-12-2025 22:05:24] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: label[for="conditions_to_approve[terms-and-conditions]"]]
+[INFO] - [04-12-2025 22:05:25] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> xpath: //button[contains(text(),"Place order")]] to be clickable
+[INFO] - [04-12-2025 22:05:25] [main] [utils.uiActions.Scrolling:24] - scrolled to the element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> xpath: //button[contains(text(),"Place order")]]
+[INFO] - [04-12-2025 22:05:25] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> xpath: //button[contains(text(),"Place order")]] to be clickable
+[INFO] - [04-12-2025 22:05:26] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> xpath: //button[contains(text(),"Place order")]]
+[INFO] - [04-12-2025 22:05:30] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: div.user-info a[href*="mylogout="]] to be clickable
+[INFO] - [04-12-2025 22:05:32] [main] [utils.uiActions.ElementActions:24] - clicked on element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: div.user-info a[href*="mylogout="]]
+[INFO] - [04-12-2025 22:05:32] [main] [utils.uiActions.ElementWaits:24] - waited for:5 seconds for element: [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: div.user-info span.hidden-sm-down] to be visible
+[INFO] - [04-12-2025 22:05:32] [main] [utils.uiActions.ElementActions:24] - got text:  Sign in  from element:  [[ChromeDriver: chrome on windows (a3871c003400e322076e8877e5460778)] -> css selector: div.user-info span.hidden-sm-down]
+[INFO] - [04-12-2025 22:05:32] [main] [utils.listener.Listener:24] - Method passed: clickLogoutButton
+]]></system-out>
+    <system-err><![CDATA[Dec 04, 2025 10:04:56 PM org.openqa.selenium.devtools.CdpVersionFinder findNearestMatch
+WARNING: Unable to find an exact match for CDP version 143, returning the closest version; found: 142; Please update to a Selenium version that supports CDP version 143
+]]></system-err>
+  </testcase>
+</testsuite>

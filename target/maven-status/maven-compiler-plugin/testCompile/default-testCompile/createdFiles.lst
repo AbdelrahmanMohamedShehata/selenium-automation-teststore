@@ -1,0 +1,10 @@
+e2eScenarios\InvalidE2EFlowTests.class
+testPages\CartPage05Test.class
+testPages\CheckoutPage06Test.class
+validations\Assertions.class
+e2eScenarios\ValidE2EFlowTests.class
+testPages\SearchPage03Test.class
+testPages\HomePage01Test.class
+testPages\ProductPage04Test.class
+testPages\LoginPage02Test.class
+testPages\OrderConfirmationPage07Test.class

@@ -1,0 +1,21 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.1.dtd" >
+<suite name="parallelSuite" parallel ="methods" thread-count ="2">
+    <listeners>
+        <listener class-name="utils.listener.Listener"/>
+    </listeners>
+    <parameter name = "URL" value ="https://teststore.automationtesting.co.uk/index.php"/>
+    <test name="All Tests in parallel">
+        <parameter name = "BrowserName" value ="chrome"/>
+        <classes>
+            <class name="testPages.HomePage01Test"/>
+            <class name="testPages.LoginPage02Test"/>
+            <class name="testPages.SearchPage03Test"/>
+            <class name="testPages.ProductPage04Test"/>
+            <class name="testPages.CartPage05Test"/>
+            <class name="testPages.CheckoutPage06Test"/>
+            <class name="testPages.OrderConfirmationPage07Test"/>
+            <class name="e2eScenarios.ValidE2EFlowTests"/>
+            <class name="e2eScenarios.InvalidE2EFlowTests"/>
+        </classes>
+    </test>
+</suite>

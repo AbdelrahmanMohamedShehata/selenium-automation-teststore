@@ -1,0 +1,267 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="16" total="24" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T22:01:52 EET" name="Test Automation Suite" finished-at="2025-12-04T22:05:33 EET" duration-ms="221183">
+    <groups>
+      <group name="Smoke Tests">
+        <method signature="CartPage05Test.clickProceedToCheckoutButton()[pri:0, instance:testPages.CartPage05Test@2693c618]" name="clickProceedToCheckoutButton" class="testPages.CartPage05Test"/>
+        <method signature="CheckoutPage06Test.test_SuccessOrderMsg()[pri:0, instance:testPages.CheckoutPage06Test@3443e476]" name="test_SuccessOrderMsg" class="testPages.CheckoutPage06Test"/>
+        <method signature="HomePage01Test.getWebsiteTitle()[pri:0, instance:testPages.HomePage01Test@8bd076a]" name="getWebsiteTitle" class="testPages.HomePage01Test"/>
+        <method signature="LoginPage02Test.loginSuccessfully()[pri:0, instance:testPages.LoginPage02Test@33e434c8]" name="loginSuccessfully" class="testPages.LoginPage02Test"/>
+        <method signature="LoginPage02Test.logoutSuccessfully()[pri:0, instance:testPages.LoginPage02Test@33e434c8]" name="logoutSuccessfully" class="testPages.LoginPage02Test"/>
+        <method signature="OrderConfirmationPage07Test.clickLogoutButton()[pri:0, instance:testPages.OrderConfirmationPage07Test@7ccfdaef]" name="clickLogoutButton" class="testPages.OrderConfirmationPage07Test"/>
+        <method signature="ProductPage04Test.addProductToCartSuccessfully()[pri:0, instance:testPages.ProductPage04Test@664212ab]" name="addProductToCartSuccessfully" class="testPages.ProductPage04Test"/>
+        <method signature="SearchPage03Test.SearchWithValidKey()[pri:0, instance:testPages.SearchPage03Test@546394ed]" name="SearchWithValidKey" class="testPages.SearchPage03Test"/>
+      </group> <!-- Smoke Tests -->
+    </groups>
+    <test started-at="2025-12-04T22:01:52 EET" name="Smoke Tests suite" finished-at="2025-12-04T22:05:33 EET" duration-ms="221183">
+      <class name="testPages.CheckoutPage06Test">
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.CheckoutPage06Test@3443e476]" started-at="2025-12-04T22:04:07 EET" name="openBrowser" finished-at="2025-12-04T22:04:35 EET" duration-ms="27927" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="test_SuccessOrderMsg()[pri:0, instance:testPages.CheckoutPage06Test@3443e476]" started-at="2025-12-04T22:04:35 EET" name="test_SuccessOrderMsg" finished-at="2025-12-04T22:04:53 EET" duration-ms="17917" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test_SuccessOrderMsg -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testPages.CheckoutPage06Test@3443e476]" started-at="2025-12-04T22:04:53 EET" name="closeBrowser" finished-at="2025-12-04T22:04:54 EET" duration-ms="557" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testPages.CheckoutPage06Test -->
+      <class name="testPages.LoginPage02Test">
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.LoginPage02Test@33e434c8]" started-at="2025-12-04T22:02:30 EET" name="openBrowser" finished-at="2025-12-04T22:02:43 EET" duration-ms="12930" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="loginSuccessfully()[pri:0, instance:testPages.LoginPage02Test@33e434c8]" started-at="2025-12-04T22:02:43 EET" name="loginSuccessfully" finished-at="2025-12-04T22:02:49 EET" duration-ms="5696" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginSuccessfully -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:testPages.LoginPage02Test@33e434c8]" started-at="2025-12-04T22:02:49 EET" name="quitBrowser" finished-at="2025-12-04T22:02:50 EET" duration-ms="884" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.LoginPage02Test@33e434c8]" started-at="2025-12-04T22:02:50 EET" name="openBrowser" finished-at="2025-12-04T22:02:59 EET" duration-ms="9749" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="logoutSuccessfully()[pri:0, instance:testPages.LoginPage02Test@33e434c8]" started-at="2025-12-04T22:02:59 EET" name="logoutSuccessfully" finished-at="2025-12-04T22:03:05 EET" duration-ms="5976" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- logoutSuccessfully -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:testPages.LoginPage02Test@33e434c8]" started-at="2025-12-04T22:03:05 EET" name="quitBrowser" finished-at="2025-12-04T22:03:07 EET" duration-ms="1126" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- testPages.LoginPage02Test -->
+      <class name="testPages.SearchPage03Test">
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.SearchPage03Test@546394ed]" started-at="2025-12-04T22:03:07 EET" name="openBrowser" finished-at="2025-12-04T22:03:13 EET" duration-ms="6208" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="SearchWithValidKey()[pri:0, instance:testPages.SearchPage03Test@546394ed]" started-at="2025-12-04T22:03:13 EET" name="SearchWithValidKey" finished-at="2025-12-04T22:03:16 EET" duration-ms="3168" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- SearchWithValidKey -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:testPages.SearchPage03Test@546394ed]" started-at="2025-12-04T22:03:16 EET" name="quitDriver" finished-at="2025-12-04T22:03:17 EET" duration-ms="593" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+      </class> <!-- testPages.SearchPage03Test -->
+      <class name="testPages.HomePage01Test">
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.HomePage01Test@8bd076a]" started-at="2025-12-04T22:01:52 EET" name="openBrowser" finished-at="2025-12-04T22:02:27 EET" duration-ms="34808" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="getWebsiteTitle()[pri:0, instance:testPages.HomePage01Test@8bd076a]" started-at="2025-12-04T22:02:27 EET" name="getWebsiteTitle" finished-at="2025-12-04T22:02:29 EET" duration-ms="1712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- getWebsiteTitle -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:testPages.HomePage01Test@8bd076a]" started-at="2025-12-04T22:02:29 EET" name="closeBrowser" finished-at="2025-12-04T22:02:30 EET" duration-ms="1284" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- testPages.HomePage01Test -->
+      <class name="testPages.OrderConfirmationPage07Test">
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.OrderConfirmationPage07Test@7ccfdaef]" started-at="2025-12-04T22:04:54 EET" name="openBrowser" finished-at="2025-12-04T22:05:26 EET" duration-ms="31869" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="clickLogoutButton()[pri:0, instance:testPages.OrderConfirmationPage07Test@7ccfdaef]" started-at="2025-12-04T22:05:26 EET" name="clickLogoutButton" finished-at="2025-12-04T22:05:32 EET" duration-ms="6456" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickLogoutButton -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:testPages.OrderConfirmationPage07Test@7ccfdaef]" started-at="2025-12-04T22:05:32 EET" name="quitDriver" finished-at="2025-12-04T22:05:33 EET" duration-ms="677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+      </class> <!-- testPages.OrderConfirmationPage07Test -->
+      <class name="testPages.ProductPage04Test">
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.ProductPage04Test@664212ab]" started-at="2025-12-04T22:03:17 EET" name="openBrowser" finished-at="2025-12-04T22:03:34 EET" duration-ms="17631" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="addProductToCartSuccessfully()[pri:0, instance:testPages.ProductPage04Test@664212ab]" started-at="2025-12-04T22:03:34 EET" name="addProductToCartSuccessfully" finished-at="2025-12-04T22:03:42 EET" duration-ms="7712" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- addProductToCartSuccessfully -->
+        <test-method is-config="true" signature="quitBrowser()[pri:0, instance:testPages.ProductPage04Test@664212ab]" started-at="2025-12-04T22:03:42 EET" name="quitBrowser" finished-at="2025-12-04T22:03:43 EET" duration-ms="609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitBrowser -->
+      </class> <!-- testPages.ProductPage04Test -->
+      <class name="testPages.CartPage05Test">
+        <test-method is-config="true" signature="openBrowser(java.lang.String,java.lang.String,org.testng.ITestContext)[pri:0, instance:testPages.CartPage05Test@2693c618]" started-at="2025-12-04T22:03:43 EET" name="openBrowser" finished-at="2025-12-04T22:04:02 EET" duration-ms="18979" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[https://teststore.automationtesting.co.uk/index.php]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[chrome]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[org.testng.TestRunner@31aab981]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- openBrowser -->
+        <test-method signature="clickProceedToCheckoutButton()[pri:0, instance:testPages.CartPage05Test@2693c618]" started-at="2025-12-04T22:04:02 EET" name="clickProceedToCheckoutButton" finished-at="2025-12-04T22:04:07 EET" duration-ms="5081" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clickProceedToCheckoutButton -->
+        <test-method is-config="true" signature="quitDriver()[pri:0, instance:testPages.CartPage05Test@2693c618]" started-at="2025-12-04T22:04:07 EET" name="quitDriver" finished-at="2025-12-04T22:04:07 EET" duration-ms="816" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- quitDriver -->
+      </class> <!-- testPages.CartPage05Test -->
+    </test> <!-- Smoke Tests suite -->
+  </suite> <!-- Test Automation Suite -->
+</testng-results>

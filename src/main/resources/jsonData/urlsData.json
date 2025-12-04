@@ -1,0 +1,8 @@
+[
+  {
+    "loginUrl": "controller=authentication?",
+    "signOutUrl": "mylogout=",
+    "productUrl": "id_product=18&id_product_attribute=36",
+    "searchUrl": "controller=search"
+  }
+]

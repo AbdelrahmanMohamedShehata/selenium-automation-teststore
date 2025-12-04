@@ -1,0 +1,613 @@
+<!DOCTYPE html>
+
+<html>
+  <head>
+  <meta charset='utf-8'>
+  <title>TestNG reports</title>
+
+    <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
+    <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
+    <script type="text/javascript" src="testng-reports.js"></script>
+    <script type="text/javascript" src="https://www.google.com/jsapi"></script>
+    <script type='text/javascript'>
+      google.load('visualization', '1', {packages:['table']});
+      google.setOnLoadCallback(drawTable);
+      var suiteTableInitFunctions = new Array();
+      var suiteTableData = new Array();
+    </script>
+    <!--
+      <script type="text/javascript" src="jquery-ui/js/jquery-ui-1.8.16.custom.min.js"></script>
+     -->
+  </head>
+
+  <body>    <div class="top-banner-root">
+      <span class="top-banner-title-font">Test results</span>
+      <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
+      <br/>
+      <span class="top-banner-font-1">1 suite</span>
+    </div> <!-- top-banner-root -->
+    <div class="navigator-root">
+      <div class="navigator-suite-header">
+        <span>All suites</span>
+        <a href="#" title="Collapse/expand all the suites" class="collapse-all-link">
+          <img src="collapseall.gif" class="collapse-all-icon">
+          </img> <!-- collapse-all-icon -->
+        </a> <!-- collapse-all-link -->
+      </div> <!-- navigator-suite-header -->
+      <div class="suite">
+        <div class="rounded-window">
+          <div class="suite-header light-rounded-window-top">
+            <a href="#" panel-name="suite-Test_Automation_Suite" class="navigator-link">
+              <span class="suite-name border-passed">Test Automation Suite</span>
+            </a> <!-- navigator-link -->
+          </div> <!-- suite-header light-rounded-window-top -->
+          <div class="navigator-suite-content">
+            <div class="suite-section-title">
+              <span>Info</span>
+            </div> <!-- suite-section-title -->
+            <div class="suite-section-content">
+              <ul>
+                <li>
+                  <a href="#" panel-name="test-xml-Test_Automation_Suite" class="navigator-link ">
+                    <span>D:\Software_Testing\Automation Projects\TestStore\smoke_tests.xml</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="testlist-Test_Automation_Suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="group-Test_Automation_Suite" class="navigator-link ">
+                    <span>1 group</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="times-Test_Automation_Suite" class="navigator-link ">
+                    <span>Times</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="reporter-Test_Automation_Suite" class="navigator-link ">
+                    <span>Reporter output</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="ignored-methods-Test_Automation_Suite" class="navigator-link ">
+                    <span>Ignored methods</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+                <li>
+                  <a href="#" panel-name="chronological-Test_Automation_Suite" class="navigator-link ">
+                    <span>Chronological view</span>
+                  </a> <!-- navigator-link  -->
+                </li>
+              </ul>
+            </div> <!-- suite-section-content -->
+            <div class="result-section">
+              <div class="suite-section-title">
+                <span>Results</span>
+              </div> <!-- suite-section-title -->
+              <div class="suite-section-content">
+                <ul>
+                  <li>
+                    <span class="method-stats">8 methods,   8 passed</span>
+                  </li>
+                  <li>
+                    <span class="method-list-title passed">Passed methods</span>
+                    <span class="show-or-hide-methods passed">
+                      <a href="#" panel-name="suite-Test_Automation_Suite" class="hide-methods passed suite-Test_Automation_Suite"> (hide)</a> <!-- hide-methods passed suite-Test_Automation_Suite -->
+                      <a href="#" panel-name="suite-Test_Automation_Suite" class="show-methods passed suite-Test_Automation_Suite"> (show)</a> <!-- show-methods passed suite-Test_Automation_Suite -->
+                    </span>
+                    <div class="method-list-content passed suite-Test_Automation_Suite">
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.SearchPage03Test" class="method navigator-link" hash-for-method="SearchWithValidKey">SearchWithValidKey</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.ProductPage04Test" class="method navigator-link" hash-for-method="addProductToCartSuccessfully">addProductToCartSuccessfully</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.OrderConfirmationPage07Test" class="method navigator-link" hash-for-method="clickLogoutButton">clickLogoutButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.CartPage05Test" class="method navigator-link" hash-for-method="clickProceedToCheckoutButton">clickProceedToCheckoutButton</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.HomePage01Test" class="method navigator-link" hash-for-method="getWebsiteTitle">getWebsiteTitle</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.LoginPage02Test" class="method navigator-link" hash-for-method="loginSuccessfully">loginSuccessfully</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.LoginPage02Test" class="method navigator-link" hash-for-method="logoutSuccessfully">logoutSuccessfully</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Test_Automation_Suite" title="testPages.CheckoutPage06Test" class="method navigator-link" hash-for-method="test_SuccessOrderMsg">test_SuccessOrderMsg</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                    </div> <!-- method-list-content passed suite-Test_Automation_Suite -->
+                  </li>
+                </ul>
+              </div> <!-- suite-section-content -->
+            </div> <!-- result-section -->
+          </div> <!-- navigator-suite-content -->
+        </div> <!-- rounded-window -->
+      </div> <!-- suite -->
+    </div> <!-- navigator-root -->
+    <div class="wrapper">
+      <div class="main-panel-root">
+        <div panel-name="suite-Test_Automation_Suite" class="panel Test_Automation_Suite">
+          <div class="suite-Test_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testPages.LoginPage02Test</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="loginSuccessfully">
+                  </a> <!-- loginSuccessfully -->
+                  <span class="method-name">loginSuccessfully</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="logoutSuccessfully">
+                  </a> <!-- logoutSuccessfully -->
+                  <span class="method-name">logoutSuccessfully</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Test_Automation_Suite-class-passed -->
+          <div class="suite-Test_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testPages.CartPage05Test</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="clickProceedToCheckoutButton">
+                  </a> <!-- clickProceedToCheckoutButton -->
+                  <span class="method-name">clickProceedToCheckoutButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Test_Automation_Suite-class-passed -->
+          <div class="suite-Test_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testPages.HomePage01Test</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="getWebsiteTitle">
+                  </a> <!-- getWebsiteTitle -->
+                  <span class="method-name">getWebsiteTitle</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Test_Automation_Suite-class-passed -->
+          <div class="suite-Test_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testPages.CheckoutPage06Test</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="test_SuccessOrderMsg">
+                  </a> <!-- test_SuccessOrderMsg -->
+                  <span class="method-name">test_SuccessOrderMsg</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Test_Automation_Suite-class-passed -->
+          <div class="suite-Test_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testPages.SearchPage03Test</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="SearchWithValidKey">
+                  </a> <!-- SearchWithValidKey -->
+                  <span class="method-name">SearchWithValidKey</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Test_Automation_Suite-class-passed -->
+          <div class="suite-Test_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testPages.OrderConfirmationPage07Test</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="clickLogoutButton">
+                  </a> <!-- clickLogoutButton -->
+                  <span class="method-name">clickLogoutButton</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Test_Automation_Suite-class-passed -->
+          <div class="suite-Test_Automation_Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">testPages.ProductPage04Test</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="addProductToCartSuccessfully">
+                  </a> <!-- addProductToCartSuccessfully -->
+                  <span class="method-name">addProductToCartSuccessfully</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Test_Automation_Suite-class-passed -->
+        </div> <!-- panel Test_Automation_Suite -->
+        <div panel-name="test-xml-Test_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">D:\Software_Testing\Automation Projects\TestStore\smoke_tests.xml</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <pre>
+&lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
+&lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
+&lt;suite name=&quot;Test Automation Suite&quot; guice-stage=&quot;DEVELOPMENT&quot; verbose=&quot;0&quot;&gt;
+  &lt;parameter name=&quot;URL&quot; value=&quot;https://teststore.automationtesting.co.uk/index.php&quot;/&gt;
+  &lt;listeners&gt;
+    &lt;listener class-name=&quot;utils.listener.Listener&quot;/&gt;
+  &lt;/listeners&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Smoke Tests suite&quot; verbose=&quot;0&quot;&gt;
+    &lt;parameter name=&quot;BrowserName&quot; value=&quot;chrome&quot;/&gt;
+    &lt;groups&gt;
+      &lt;run&gt;
+        &lt;include name=&quot;Smoke Tests&quot;/&gt;
+      &lt;/run&gt;
+    &lt;/groups&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;testPages.HomePage01Test&quot;/&gt;
+      &lt;class name=&quot;testPages.LoginPage02Test&quot;/&gt;
+      &lt;class name=&quot;testPages.SearchPage03Test&quot;/&gt;
+      &lt;class name=&quot;testPages.ProductPage04Test&quot;/&gt;
+      &lt;class name=&quot;testPages.CartPage05Test&quot;/&gt;
+      &lt;class name=&quot;testPages.CheckoutPage06Test&quot;/&gt;
+      &lt;class name=&quot;testPages.OrderConfirmationPage07Test&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Smoke Tests suite --&gt;
+&lt;/suite&gt; &lt;!-- Test Automation Suite --&gt;
+            </pre>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="testlist-Test_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Tests for Test Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <ul>
+              <li>
+                <span class="test-name">Smoke Tests suite (7 classes)</span>
+              </li>
+            </ul>
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="group-Test_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Groups for Test Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="test-group">
+              <span class="test-group-name">Smoke Tests</span>
+              <br/>
+              <div class="method-in-group">
+                <span class="method-in-group-name">SearchWithValidKey</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">addProductToCartSuccessfully</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">clickLogoutButton</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">clickProceedToCheckoutButton</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">getWebsiteTitle</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">loginSuccessfully</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">logoutSuccessfully</span>
+                <br/>
+              </div> <!-- method-in-group -->
+              <div class="method-in-group">
+                <span class="method-in-group-name">test_SuccessOrderMsg</span>
+                <br/>
+              </div> <!-- method-in-group -->
+            </div> <!-- test-group -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="times-Test_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Times for Test Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="times-div">
+              <script type="text/javascript">
+suiteTableInitFunctions.push('tableData_Test_Automation_Suite');
+function tableData_Test_Automation_Suite() {
+var data = new google.visualization.DataTable();
+data.addColumn('number', 'Number');
+data.addColumn('string', 'Method');
+data.addColumn('string', 'Class');
+data.addColumn('number', 'Time (ms)');
+data.addRows(8);
+data.setCell(0, 0, 0)
+data.setCell(0, 1, 'test_SuccessOrderMsg')
+data.setCell(0, 2, 'testPages.CheckoutPage06Test')
+data.setCell(0, 3, 17917);
+data.setCell(1, 0, 1)
+data.setCell(1, 1, 'addProductToCartSuccessfully')
+data.setCell(1, 2, 'testPages.ProductPage04Test')
+data.setCell(1, 3, 7712);
+data.setCell(2, 0, 2)
+data.setCell(2, 1, 'clickLogoutButton')
+data.setCell(2, 2, 'testPages.OrderConfirmationPage07Test')
+data.setCell(2, 3, 6456);
+data.setCell(3, 0, 3)
+data.setCell(3, 1, 'logoutSuccessfully')
+data.setCell(3, 2, 'testPages.LoginPage02Test')
+data.setCell(3, 3, 5976);
+data.setCell(4, 0, 4)
+data.setCell(4, 1, 'loginSuccessfully')
+data.setCell(4, 2, 'testPages.LoginPage02Test')
+data.setCell(4, 3, 5696);
+data.setCell(5, 0, 5)
+data.setCell(5, 1, 'clickProceedToCheckoutButton')
+data.setCell(5, 2, 'testPages.CartPage05Test')
+data.setCell(5, 3, 5081);
+data.setCell(6, 0, 6)
+data.setCell(6, 1, 'SearchWithValidKey')
+data.setCell(6, 2, 'testPages.SearchPage03Test')
+data.setCell(6, 3, 3168);
+data.setCell(7, 0, 7)
+data.setCell(7, 1, 'getWebsiteTitle')
+data.setCell(7, 2, 'testPages.HomePage01Test')
+data.setCell(7, 3, 1712);
+window.suiteTableData['Test_Automation_Suite']= { tableData: data, tableDiv: 'times-div-Test_Automation_Suite'}
+return data;
+}
+              </script>
+              <span class="suite-total-time">Total running time: 53 seconds</span>
+              <div id="times-div-Test_Automation_Suite">
+              </div> <!-- times-div-Test_Automation_Suite -->
+            </div> <!-- times-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="reporter-Test_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Reporter output for Test Automation Suite</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="ignored-methods-Test_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">16 ignored methods</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">testPages.CartPage05Test</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">removeTheCart</span>
+                <br/>
+                <span class="ignored-method-name">updateTheCartByZeroInQuantity</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">testPages.LoginPage02Test</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">clickForgotPassword</span>
+                <br/>
+                <span class="ignored-method-name">loginWithInvalidEmail</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">testPages.CheckoutPage06Test</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">signInSuccessfully</span>
+                <br/>
+                <span class="ignored-method-name">enterAddressSuccessfully</span>
+                <br/>
+                <span class="ignored-method-name">test_ChooseTaxShippingMethod</span>
+                <br/>
+                <span class="ignored-method-name">loginWithInvalidEmail</span>
+                <br/>
+                <span class="ignored-method-name">test_ChooseFreeShippingMethod</span>
+                <br/>
+                <span class="ignored-method-name">test_ShippingMethod</span>
+                <br/>
+                <span class="ignored-method-name">test_NoShippingMethodMsg</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">testPages.SearchPage03Test</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">SearchWithInvalidKey</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+            <div class="ignored-class-div">
+              <span class="ignored-class-name">testPages.ProductPage04Test</span>
+              <div class="ignored-methods-div">
+                <span class="ignored-method-name">addProductToCartWithZeroQuantity</span>
+                <br/>
+                <span class="ignored-method-name">addProductToCartWithTextQuantity</span>
+                <br/>
+                <span class="ignored-method-name">addProductToCartWithFloatQuantity</span>
+                <br/>
+                <span class="ignored-method-name">addProductToCartWithNegativeQuantity</span>
+                <br/>
+              </div> <!-- ignored-methods-div -->
+            </div> <!-- ignored-class-div -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+        <div panel-name="chronological-Test_Automation_Suite" class="panel">
+          <div class="main-panel-header rounded-window-top">
+            <span class="header-content">Methods in chronological order</span>
+          </div> <!-- main-panel-header rounded-window-top -->
+          <div class="main-panel-content rounded-window-bottom">
+            <div class="chronological-class">
+              <div class="chronological-class-name">testPages.HomePage01Test</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">0 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">getWebsiteTitle</span>
+                <span class="method-start">35141 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">36981 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testPages.LoginPage02Test</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">38280 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">loginSuccessfully</span>
+                <span class="method-start">51238 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">quitBrowser</span>
+                <span class="method-start">56949 ms</span>
+              </div> <!-- configuration-method after -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">57849 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">logoutSuccessfully</span>
+                <span class="method-start">67611 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">quitBrowser</span>
+                <span class="method-start">73594 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testPages.SearchPage03Test</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">74720 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">SearchWithValidKey</span>
+                <span class="method-start">80931 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">quitDriver</span>
+                <span class="method-start">84104 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testPages.ProductPage04Test</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">84702 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">addProductToCartSuccessfully</span>
+                <span class="method-start">102351 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">quitBrowser</span>
+                <span class="method-start">110078 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testPages.CartPage05Test</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">110687 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">clickProceedToCheckoutButton</span>
+                <span class="method-start">129666 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">quitDriver</span>
+                <span class="method-start">134763 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testPages.CheckoutPage06Test</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">135579 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">test_SuccessOrderMsg</span>
+                <span class="method-start">163510 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">closeBrowser</span>
+                <span class="method-start">181439 ms</span>
+              </div> <!-- configuration-method after -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">testPages.OrderConfirmationPage07Test</div> <!-- chronological-class-name -->
+              <div class="configuration-method before">
+                <span class="method-name">openBrowser(https://teststore.automationtesting.co.uk/index.php, chrome, org.testng.TestRunner@31aab981)</span>
+                <span class="method-start">181996 ms</span>
+              </div> <!-- configuration-method before -->
+              <div class="test-method">
+                <span class="method-name">clickLogoutButton</span>
+                <span class="method-start">213873 ms</span>
+              </div> <!-- test-method -->
+              <div class="configuration-method after">
+                <span class="method-name">quitDriver</span>
+                <span class="method-start">220329 ms</span>
+              </div> <!-- configuration-method after -->
+          </div> <!-- main-panel-content rounded-window-bottom -->
+        </div> <!-- panel -->
+      </div> <!-- main-panel-root -->
+    </div> <!-- wrapper -->
+  </body>
+<script type="text/javascript" src="testng-reports2.js"></script>
+</html>
