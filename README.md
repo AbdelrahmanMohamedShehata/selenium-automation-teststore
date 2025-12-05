@@ -5,6 +5,7 @@
 
 The Test Store Automation Testing Framework is a comprehensive, maintainable, and scalable automated testing solution designed to validate the Test Store e-commerce web application.
 
+
 🛠 Tech Stack
 
 Technology / Tool	Purpose
@@ -98,5 +99,3 @@ To generate and view Allure reports after test execution, run:
 
  allure serve test-results/allure-results
  
-
-mvn allure:serve
